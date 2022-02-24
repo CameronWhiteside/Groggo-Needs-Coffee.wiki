@@ -34,11 +34,13 @@ As a logged in user, I want to be able to create visualizations of weighted grap
 * **Editing Features:** When viewing an existing feature, I would like to be able to change its start and end points by clicking and dragging them to the appropriate location.
 * **Deleting Features:** I can remove features from my maps altogether.
 
-## Feature Types
-* **Viewing Feature Types:** I can view a list of feature types, streets, forest, and water, each with differing travel speeds, in order to abstract the manner in which they delete & create new weighted edges in an easy-to-understand simulation.
 
 ## Algorithm Simulations
 * **Creating Simulations:** I can initiate a simulation by clicking a simulation button visible on each map page.
 * **Viewing Simulations:** I can view a traversal simulation on any map I've created by adding an Origin Feature, a Destination features, and various traversal features to create a unique graph.
 * **Editing Simulations:** Once generated, I can change toggle heat map modes on or off to change the display of my simulation result.
+
+
+## Feature Types
+* **Viewing Feature Types:** I can view a list of feature types, streets, forest, and water, each with differing travel speeds, in order to abstract the manner in which they delete & create new weighted edges in an easy-to-understand simulation.
 
