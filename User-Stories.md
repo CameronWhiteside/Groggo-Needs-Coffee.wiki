@@ -24,9 +24,9 @@
 As a logged in user, I want to be able to create visualizations of weighted graphs to help me better understand common graph algorithms.
 
 * **Creating A Map:** I want to be able to create a map with the click of a button, and be presented with a blank grid and the opportunity to give the map any name that I'd like.
-* **Viewing A Map:** Once I created a map, I would like to be able to view it in thumbnail form on my splash page, and to be able to view the map in full detail, including its features, on a full web page.
+* **Viewing A Map:** Once I created a map, I would like to be able to view the map in full detail, including its features, on a full web page.
 * **Updating A Map:** On the map's full web page, I would like to be able to change the base properties of the map, such as its name.
-* **Deleting A Map:** On both my splash page and the map's unique webpage, I would like to be able to delete maps that I no longer would like to use.
+* **Deleting A Map:** On the map page, I would like to be able to delete maps that I no longer would like to use.
 
 ## Map Features
 * **Creating A Feature:** When on the page for one of my maps, I can create a feature by selecting its type from a menu, and clicking the map where I'd like the feature to stop and start.
@@ -35,10 +35,10 @@ As a logged in user, I want to be able to create visualizations of weighted grap
 * **Deleting Features:** I can remove features from my maps altogether.
 
 ## Feature Types
-* **Viewing Feature Types:** I can view a list of feature types, such as pathways, alleys, streets, and highways, each with differing crossability and speeds, in order to abstract the manner in which they delete & create new weighted edges in an easy-to-understand simulation.
+* **Viewing Feature Types:** I can view a list of feature types, streets, forest, and water, each with differing travel speeds, in order to abstract the manner in which they delete & create new weighted edges in an easy-to-understand simulation.
 
 ## Algorithm Simulations
 * **Creating Simulations:** I can initiate a simulation by clicking a simulation button visible on each map page.
 * **Viewing Simulations:** I can view a traversal simulation on any map I've created by adding an Origin Feature, a Destination features, and various traversal features to create a unique graph.
-* **Editing Simulations:** I can change a simulation mode with a toggle to view a step through each source-code loop, or in one continual animation
+* **Editing Simulations:** Once generated, I can change toggle heat map modes on or off to change the display of my simulation result.
 
